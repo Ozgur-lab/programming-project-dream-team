@@ -13,3 +13,9 @@ venv/
 *.mex*
 # Node
 node_modules/
+# Jupyter / Word
+.ipynb_checkpoints/
+~$*
+# Video is too big for GitHub (it comes from Moodle)
+*.MOV
+*.mov
