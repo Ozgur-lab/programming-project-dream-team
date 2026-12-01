@@ -1,0 +1,4 @@
+method,heart_rate_bpm
+"FFT (whole record, grayscale)",71.5
+Peak detection (mean IBI),71.8
+Sliding-window FFT (median),71.6
